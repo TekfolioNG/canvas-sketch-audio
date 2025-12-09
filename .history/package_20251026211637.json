@@ -1,0 +1,17 @@
+{
+  "name": "domestika-sketches",
+  "version": "1.0.0",
+  "description": "Creative coding experiments with canvas-sketch",
+  "main": "sketch.js",
+  "scripts": {
+    "start": "canvas-sketch sketch.js --open",
+    "build": "canvas-sketch sketch.js --output=./output"
+  },
+  "keywords": ["canvas-sketch", "creative-coding", "art"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "canvas-sketch": "0.7.7"
+  }
+}

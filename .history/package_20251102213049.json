@@ -1,0 +1,25 @@
+{
+  "name": "domestika-audio",
+  "version": "1.0.0",
+  "description": "Creative coding experiments with canvas-sketch",
+  "main": "sketch.js",
+  "scripts": {
+    "start": "canvas-sketch audio.js --open",
+    "build": "canvas-sketch audio --output=./output"
+  },
+  "keywords": [
+    "canvas-sketch",
+    "creative-coding",
+    "art"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@ffmpeg-installer/win32-x64": "^4.1.0",
+    "canvas-sketch": "0.7.7",
+    "canvas-sketch-cli": "^1.15.0",
+    "canvas-sketch-util": "^1.10.0",
+    "colormap": "^2.3.2"
+  }
+}

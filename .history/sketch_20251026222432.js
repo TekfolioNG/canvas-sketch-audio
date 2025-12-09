@@ -1,0 +1,25 @@
+const canvasSketch = require("canvas-sketch");
+
+const settings = {
+  dimensions: [2048, 2048],
+};
+
+const sketch = () => {
+  return ({ context, width, height }) => {
+    context.fillStyle = "green";
+    context.fillRect(0, 0, width, height);
+
+    // Set line width
+    context.lineWidth = 10 / ontextWall;
+    context.strokeRect(75, 140, 150, 110) / ontextDoor;
+    context.fillRect(130, 190, 40, 60) / ontextRoof;
+    context.beginPath();
+    context.moveTo(50, 140);
+    context.lineTo(150, 60);
+    context.lineTo(250, 140);
+    context.closePath();
+    context.stroke();
+  };
+};
+
+canvasSketch(sketch, settings);
